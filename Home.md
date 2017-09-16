@@ -1,8 +1,6 @@
-# TODO
+# Related ideas
 * princess game rules
 * soldier game rules
-* mobile version
-* super secret admin mode
 
 # DONE
 * deploy to heroku
@@ -10,3 +8,5 @@
 * add bishop movement
 * remove unused code
 * add multiple file loading - webpack, amd ?
+* mobile version
+* super secret admin mode
